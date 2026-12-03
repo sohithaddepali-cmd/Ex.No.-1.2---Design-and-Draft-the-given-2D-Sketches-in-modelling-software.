@@ -21,21 +21,9 @@
 9.Select the ISO standard and arrange the drawing views.
 10.Save the final design.
  
- ![image](https://user-images.githubusercontent.com/113594316/198232594-2187c1c1-4e85-437f-99f7-263bb1a3e968.png)
- 
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232771-48e6582d-4410-430a-a9d4-70e400255580.png)
- 
+<img width="916" height="717" alt="image" src="https://github.com/user-attachments/assets/ef1d59b5-6a16-42df-92fd-76133ab2b964" />
 
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232845-1608e574-732c-44b2-9921-39e920b70e2e.png)
- 
-
- ![image](https://user-images.githubusercontent.com/113594316/198232907-8275f39c-9031-4cf4-b0c4-8eb568e477ab.png)
-
- ![image](https://user-images.githubusercontent.com/113594316/198232997-7172a35b-79a2-45e4-88a3-5e741b4d90ce.png)
- 
- ![image](https://user-images.githubusercontent.com/113594316/198233011-28615257-fc2b-4c81-852a-49722c948e07.png)
+<img width="1332" height="823" alt="image" src="https://github.com/user-attachments/assets/3a71ce0b-78eb-47c5-a245-5292a5272769" />
  
  
  ## SKETCH
